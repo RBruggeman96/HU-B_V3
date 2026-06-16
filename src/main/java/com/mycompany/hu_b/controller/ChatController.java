@@ -62,7 +62,7 @@ public class ChatController {
         }
 
         if (!knowledgeReady) {
-            view.addAssistantBubble("De gids is nog niet klaar met laden. Probeer het zo opnieuw.", false);
+            view.addAssistantBubble("De gids is nog niet klaar met laden. Probeer het opnieuw.", false);
             return;
         }
 
